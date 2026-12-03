@@ -133,16 +133,10 @@ export const contact = [
     icon: "fa-solid fa-envelope",
   },
   {
-    label: "GitHub",
-    link: "https://github.com/deekshag-reddy",
-    icon: "fa-brands fa-github",
+    label: "LinkedIn",
+    link: "https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/",
+    icon: "fa-brands fa-linkedin",
   },
-  // Add your LinkedIn here (replace the URL), then remove the // markers:
-  // {
-  //   label: "LinkedIn",
-  //   link: "https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/",
-  //   icon: "fa-brands fa-linkedin",
-  // },
 ];
 
 export const footer = [
