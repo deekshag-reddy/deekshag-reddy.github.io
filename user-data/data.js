@@ -1,7 +1,3 @@
-// Replace ONLY these four exports in user-data/data.js.
-// Leave the template's existing `adventures`, `contact`, and `footer`
-// exports in place (see the notes in chat for editing those).
-
 export const bio = [
   "Hi, I'm Deeksha Reddy Gangumalla, a Statistics and Data Science student at the University of Arizona (BS, May 2027) with a minor in Entrepreneurship and Innovation.",
   "I work where data meets finance and strategy. As an Investment Analyst at Tech Launch Arizona, I run due diligence, risk assessment, and financial modeling for startups in a $5M seed fund. I've also built Power BI dashboards that quantified roughly $249.5M in local economic activity for the Leander Chamber of Commerce.",
@@ -100,5 +96,58 @@ export const education = [
     details: [],
     tags: ["Statistics", "Data Science", "Entrepreneurship"],
     icon: "graduation-cap",
+  },
+];
+
+export const projects = [
+  {
+    title: "fintrackr",
+    description:
+      "An R package for personal finance analysis: budgeting, transaction analysis, investment growth modeling, debt repayment projections, and financial data visualization.",
+    tags: ["R", "Personal Finance", "Data Visualization", "Financial Modeling"],
+    repo: "https://github.com/deekshag-reddy/fintrackr",
+    demo: "",
+    icon: "fa-solid fa-chart-line",
+  },
+  {
+    title: "COVID-19 Factor Structural Break",
+    description:
+      "Tests whether COVID-19 triggered a structural break in equity factor-return relationships using Fama-French factors and industry portfolios (2010–2025). Built ANCOVA models across Consumer NonDurables, Manufacturing, and Retail to test whether Value, Profitability, and Momentum exposures shifted after March 2020, with diagnostics and F-tests comparing full vs. reduced models.",
+    tags: ["R", "ANCOVA", "Fama-French", "Econometrics"],
+    repo: "https://github.com/deekshag-reddy/covid-factor-structural-break",
+    demo: "",
+    icon: "fa-solid fa-chart-area",
+  },
+];
+
+// Empty for now so the page loads. Add your own interests later,
+// using the same shape as the template's original entries.
+export const adventures = [];
+
+export const circuits = [];
+
+export const contact = [
+  {
+    label: "gangumalladeeksha@gmail.com",
+    link: "mailto:gangumalladeeksha@gmail.com",
+    icon: "fa-solid fa-envelope",
+  },
+  {
+    label: "GitHub",
+    link: "https://github.com/deekshag-reddy",
+    icon: "fa-brands fa-github",
+  },
+  // Add your LinkedIn here (replace the URL), then remove the // markers:
+  // {
+  //   label: "LinkedIn",
+  //   link: "https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/",
+  //   icon: "fa-brands fa-linkedin",
+  // },
+];
+
+export const footer = [
+  {
+    label: "copyright-text",
+    data: ["Deeksha Reddy Gangumalla · Statistics & Data Science"],
   },
 ];
