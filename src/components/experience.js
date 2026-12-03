@@ -36,11 +36,11 @@ const experienceTemplate = () => {
       <div class="section-heading">
         <p class="section-eyebrow" data-reveal>Career</p>
         <h2 class="section-title" id="experience-title" data-reveal>
-          Six years of shipping frontends at scale.
+          From startup due diligence to local-economy analytics.
         </h2>
         <p class="section-subtitle" data-reveal>
-          TypeScript products across fintech, logistics and healthtech — and the
-          production AI built on top of them.
+          Investment analysis, data dashboards, and finance and strategy work across
+          university, startup, and community settings.
         </p>
       </div>
       <div class="timeline">
