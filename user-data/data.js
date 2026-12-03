@@ -134,7 +134,7 @@ export const contact = [
   },
   {
     label: "LinkedIn",
-    link: "https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/",
+    link: "https://www.linkedin.com/in/deekshareddy10",
     icon: "fa-brands fa-linkedin",
   },
 ];
