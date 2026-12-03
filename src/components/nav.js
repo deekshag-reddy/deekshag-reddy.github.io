@@ -8,14 +8,11 @@ const NAV_LINKS = [
   { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
-  { id: "github", label: "GitHub" },
-  { id: "blog", label: "Writing" },
-  { id: "adventures", label: "Adventures" },
   { id: "contact", label: "Contact" },
 ];
 
 // The desktop bar stays short and calm, like the reference design.
-const PRIMARY_IDS = ["about", "experience", "skills", "projects", "blog"];
+const PRIMARY_IDS = ["about", "experience", "skills", "projects"];
 
 const linkItem = (link, mobile = false) => html`
   <li>
@@ -32,11 +29,11 @@ const linkItem = (link, mobile = false) => html`
 const navTemplate = () => html`
   <header class="site-nav" id="siteNav">
     <div class="container nav-inner">
-      <a href="#hero" class="nav-logo" aria-label="Vinay Somawat — back to top">
+      <a href="#hero" class="nav-logo" aria-label="Deeksha Reddy Gangumalla — back to top">
         ${PROFILE_PHOTO
           ? html`<img class="nav-avatar" src="${PROFILE_PHOTO}" alt="" width="36" height="36" />`
           : html`<img class="nav-avatar nav-logo-mark" src="./logo.svg" alt="" width="36" height="36" />`}
-        <span>vinay somawat</span>
+        <span>deeksha reddy</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
