@@ -19,6 +19,18 @@ export const skills = [
 
 export const experience = [
   {
+    title: "Investment Analyst",
+    duration: "Oct 2024 - Present",
+    subtitle: "Tech Launch Arizona, University of Arizona",
+    details: [
+      "Conduct due diligence, risk assessment, and financial modeling for startup investments within a $5M seed fund, using PitchBook to source market, funding, and comparable-company data",
+      "Evaluate market, operational, and credit risks with data-driven frameworks, surfacing key risk indicators that shape investment committee decisions",
+      "Partner with private equity firms and investment banks to align funding strategy with market risk profiles, translating quantitative findings into actionable investment theses",
+    ],
+    tags: ["Due Diligence", "PitchBook", "Risk Analysis"],
+    icon: "briefcase",
+  },
+  {
     title: "Industry Engagement Operations Assistant",
     duration: "Aug 2026 - Present",
     subtitle: "Office of Research & Partnerships, University of Arizona",
@@ -62,18 +74,6 @@ export const experience = [
     ],
     tags: ["React.js", "Cypress", "Test Automation"],
     icon: "code",
-  },
-  {
-    title: "Investment Analyst",
-    duration: "Oct 2024 - Present",
-    subtitle: "Tech Launch Arizona, University of Arizona",
-    details: [
-      "Conduct due diligence, risk assessment, and financial modeling for startup investments within a $5M seed fund, using PitchBook to source market, funding, and comparable-company data",
-      "Evaluate market, operational, and credit risks with data-driven frameworks, surfacing key risk indicators that shape investment committee decisions",
-      "Partner with private equity firms and investment banks to align funding strategy with market risk profiles, translating quantitative findings into actionable investment theses",
-    ],
-    tags: ["Due Diligence", "PitchBook", "Risk Analysis"],
-    icon: "briefcase",
   },
   {
     title: "Finance & Strategy Manager",
