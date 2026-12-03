@@ -11,16 +11,12 @@ const socialLabel = (item) => (item.label.includes("@") ? "Email" : item.label);
 const footerTemplate = () => html`
   <div class="container footer-inner">
     <div class="footer-brand">
-      <p class="footer-logo">vinay somawat</p>
+      <p class="footer-logo">deeksha reddy</p>
       <p class="footer-tagline">
-        Senior Frontend Engineer · React, Next.js, Angular &amp; TypeScript · Shipping fast
-        interfaces and production AI.
+        Data &amp; Investment Analyst · SQL, Python, R &amp; Power BI · Turning messy data into
+        clear decisions.
       </p>
       <p class="footer-copy">© ${new Date().getFullYear()} ${copyrightText}</p>
-      <p class="footer-visitors">
-        <span class="visitor-label">Visitors</span>
-        <span id="visitorCount" class="visitor-number">—</span>
-      </p>
     </div>
 
     <div class="footer-col">
@@ -39,7 +35,7 @@ const footerTemplate = () => html`
     <div class="footer-col">
       <p class="footer-col-title">Site</p>
       <ul>
-        ${NAV_LINKS.filter((link) => ["about", "experience", "projects", "blog", "contact"].includes(link.id)).map(
+        ${NAV_LINKS.filter((link) => ["about", "experience", "projects", "contact"].includes(link.id)).map(
           (link) => html`<li><a href="#${link.id}">${link.label}</a></li>`
         )}
         <li><a href="${RESUME_URL}" target="_blank" rel="noopener noreferrer">Resume</a></li>
