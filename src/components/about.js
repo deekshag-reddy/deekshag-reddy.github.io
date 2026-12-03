@@ -15,10 +15,10 @@ function yearsOfExperience() {
 function buildStats() {
   const years = yearsOfExperience();
   return [
-    { value: years ? `${years}+` : "5+", label: "Years of experience" },
-    { value: "300K+", label: "Sellers on platforms I've built for" },
-    { value: "15K", label: "Staff using the RAG assistant I shipped" },
-    { value: "80%", label: "Faster releases via an LLM-powered CI pipeline" },
+    { value: years ? `${years}+` : "2+", label: "Years of experience in finance & analytics" },
+    { value: "$5M", label: "Seed fund I run startup due diligence for" },
+    { value: "$249.5M", label: "Local economic activity quantified in Power BI" },
+    { value: "86", label: "Member businesses analyzed in my dashboard" },
   ];
 }
 
@@ -34,7 +34,7 @@ const aboutTemplate = () => html`
     <div class="about-copy">
       <p class="section-eyebrow" data-reveal>About</p>
       <h2 class="section-title" id="about-title" data-reveal>
-        Engineering that holds up under real traffic.
+        Data that holds up under real scrutiny.
       </h2>
       <div class="about-bio" data-reveal>
         ${bio.map((paragraph) => html`<p>${paragraph}</p>`)}
