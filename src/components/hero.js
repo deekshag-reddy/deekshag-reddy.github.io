@@ -5,35 +5,16 @@ import { contact, skills, experience, education } from "../../user-data/data.js"
 
 // Icons for the scrolling stack strip under the hero (falls back to a generic code icon).
 const STACK_ICONS = {
-  React: "fa-brands fa-react",
-  "Next.js": "fa-solid fa-n",
-  Angular: "fa-brands fa-angular",
-  Signals: "fa-solid fa-bolt",
-  TypeScript: "fa-brands fa-js",
-  JavaScript: "fa-brands fa-js",
-  RxJS: "fa-solid fa-water",
-  NgRx: "fa-solid fa-database",
-  "Tailwind CSS": "fa-solid fa-wind",
-  "Micro-frontends": "fa-solid fa-puzzle-piece",
-  "Design Systems": "fa-solid fa-swatchbook",
-  Accessibility: "fa-solid fa-universal-access",
-  "Node.js": "fa-brands fa-node-js",
-  Express: "fa-solid fa-server",
-  GraphQL: "fa-solid fa-diagram-project",
-  WebSockets: "fa-solid fa-plug",
-  SSE: "fa-solid fa-tower-broadcast",
-  PostgreSQL: "fa-solid fa-database",
+  SQL: "fa-solid fa-database",
   Python: "fa-brands fa-python",
-  "Claude API": "fa-solid fa-wand-magic-sparkles",
-  OpenAI: "fa-solid fa-robot",
-  RAG: "fa-solid fa-magnifying-glass-chart",
-  LangChain: "fa-solid fa-link",
-  Vitest: "fa-solid fa-flask",
-  Jest: "fa-solid fa-vial",
-  Playwright: "fa-solid fa-masks-theater",
-  Docker: "fa-brands fa-docker",
-  AWS: "fa-brands fa-aws",
-  "GitHub Actions": "fa-brands fa-github",
+  R: "fa-solid fa-chart-line",
+  "Power BI": "fa-solid fa-chart-column",
+  Excel: "fa-solid fa-file-excel",
+  "React.js": "fa-brands fa-react",
+  Cypress: "fa-solid fa-circle-check",
+  Airtable: "fa-solid fa-table",
+  "Financial Modeling": "fa-solid fa-calculator",
+  "Risk Analysis": "fa-solid fa-scale-balanced",
 };
 
 const socialIcon = (item) => html`
@@ -58,21 +39,21 @@ const stackItem = (name) => html`
   </li>
 `;
 
-// Shown in the hero's tilted frame when no PROFILE_PHOTO is configured — built only from data.js.
+// Shown in the hero's tilted frame when no PROFILE_PHOTO is configured.
 const profileCard = () => {
-  const [latest, ...previous] = experience;
+  const [latest] = experience;
   const isCurrent = /present/i.test(latest.duration);
   const rows = [
     { label: isCurrent ? "Currently" : "Latest", value: `${latest.subtitle} · ${latest.title}` },
-    { label: "Previously", value: previous.map((item) => item.title.split(" ")[0]).join(" · ") },
+    { label: "Previously", value: "Leander Chamber of Commerce · ARSoft Solutions · Student-Made Arizona" },
     { label: "Education", value: education[0]?.subtitle ?? "" },
-    { label: "Core stack", value: "React · Next.js · Angular · TypeScript" },
+    { label: "Core stack", value: "SQL · Python · R · Power BI" },
   ];
   return html`
     <div class="hero-card">
       <div class="hero-card-top">
-        <span class="hero-card-monogram">VS</span>
-        <span class="hero-card-status"><span class="hero-card-dot"></span>Open to interesting problems</span>
+        <span class="hero-card-monogram">DG</span>
+        <span class="hero-card-status"><span class="hero-card-dot"></span>Open to opportunities</span>
       </div>
       <dl class="hero-card-rows">
         ${rows.map(
@@ -86,14 +67,14 @@ const profileCard = () => {
 const heroTemplate = () => html`
   <div class="container hero-inner">
     <div class="hero-copy">
-      <p class="hero-eyebrow" data-reveal>Senior Frontend Engineer · React · Angular · AI</p>
+      <p class="hero-eyebrow" data-reveal>Data Analyst · Investment Analyst · Finance</p>
       <h1 class="hero-title" data-reveal>
-        Hey, I'm <span class="highlight">Vinay</span>.
+        Hey, I'm <span class="highlight">Deeksha</span>.
       </h1>
       <p class="hero-description" data-reveal>
-        I build TypeScript products in React, Next.js and Angular — and ship production AI
-        on top of them. Six years across fintech, logistics and healthtech, on platforms
-        used by 300K+ sellers.
+        I turn messy data into clear investment and business decisions. Statistics and Data
+        Science student at the University of Arizona, with hands-on experience in startup due
+        diligence, financial modeling, risk analysis, and Power BI dashboards.
       </p>
       <div class="hero-cta-row" data-reveal>
         <a class="btn btn-dark ripple" href="#experience">
@@ -106,7 +87,7 @@ const heroTemplate = () => html`
       <ul class="hero-socials" data-reveal aria-label="Social links">
         ${contact.map((item) => socialIcon(item))}
       </ul>
-      <p class="hero-resume-updated" data-reveal>Resume updated Nov 2026</p>
+      <p class="hero-resume-updated" data-reveal>Resume updated Dec 2026</p>
     </div>
 
     <div class="hero-visual" data-reveal>
@@ -115,7 +96,7 @@ const heroTemplate = () => html`
           ? html`<img
               class="hero-photo"
               src="${PROFILE_PHOTO}"
-              alt="Portrait of Vinay Somawat"
+              alt="Portrait of Deeksha Reddy Gangumalla"
               width="448"
               height="560"
             />`
